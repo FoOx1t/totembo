@@ -1,0 +1,78 @@
+.header {
+    padding-top: 50px;
+
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.header__nav-list_div {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.header__nav-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.header__nav-list_icon {
+    display: flex;
+    justify-content: center;
+    gap: 42px;
+}
+
+.header___nav-logo_link {
+    font-family: var(--MB);
+    color: var(--black);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 23px;
+}
+
+.header__nav-list_item-link {
+    font-family: var(--MR);
+    color: var(--grey);
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.header__nav-list_icon_item-link-a {
+    font-family: var(--MR);
+    color: var(--grey);
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+@media screen and (max-width: 1060px) {
+    .header__nav {
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    .header__nav-logo {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 580px) {
+    .header__nav-list {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header__nav-list_div {
+        gap: 20px;
+    }
+
+    .header__nav-list_div {
+        flex-wrap: wrap;
+    }
+}

@@ -1,0 +1,82 @@
+.sale__leader {
+  padding-top: 60px;
+
+}
+
+.sale__leader-title {
+  position: relative;
+}
+
+.sale__leader-h {
+  text-align: center;
+  font-family: "MR";
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: 2.2px;
+}
+
+.sale__leader-grid {
+  padding-top: 62px;
+  display: grid;
+  grid-auto-rows: 485px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px
+}
+
+.sale__leader-cards-title {
+  font-family: var(--MR);
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.sale__leader-cards_name {
+  font-family: var(--MB);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.sale__leader-cards_sell {
+  font-family: var(--MR);
+  font-weight: 400;
+
+  font-size: 20px;
+  line-height: 23px;
+}
+
+.sale__leader-cards {
+  position: relative;
+}
+
+@media screen and (max-width: 1020px) {
+  .sale__leader-grid {
+    gap: 20px
+  }
+}
+
+@media screen and (max-width: 975px) {
+  .sale__leader-grid {
+    display: grid;
+    grid-auto-rows: 485px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px
+  }
+
+}
+
+@media screen and (max-width: 675px) {
+  .sale__leader-grid {
+    display: grid;
+    grid-auto-rows: 485px;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px
+  }
+}
+
+.sale__leader-p {
+  font-family: var(--MR);
+font-weight: 400;
+font-size: 30px;
+color: #323232;
+text-align: center;
+margin: 60px 0;
+}
